@@ -47,3 +47,5 @@
 ## Bonus
 * Logged in users can like comments.
 * Read time for each post.
+* Topics/categories
+* Bookmarks
