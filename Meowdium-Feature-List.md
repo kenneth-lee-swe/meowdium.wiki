@@ -34,7 +34,7 @@
 * Logged in users will see pawsts from who they pawllow.
 * Posts on feed include author, title, text snippet, thumbnail, and timestamp.
 
-## Production README
+## 8. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
