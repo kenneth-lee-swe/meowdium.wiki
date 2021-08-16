@@ -2,7 +2,7 @@
 
 This example will be based off of [medium](medium.com).
 
-Meowdium, a [medium](medium.com) clone, is a blog where cats can share stories that can be viewed and liked by followers. 
+Meowdium, a [medium](https://www.medium.com) clone, is a blog where cats can share stories that can be viewed and liked by followers. 
 
 
 ## [Feature List](https://github.com/kennethmanhonglee/meowdium/wiki/Meowdium-Feature-List)
