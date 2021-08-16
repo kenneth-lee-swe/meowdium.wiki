@@ -28,7 +28,6 @@
 * Logged in users can pawllow other users.
 * Logged in users can unpawllow other users.
 * All users can view other users' pawllowers.
-* 
 
 ## 7. Feed
 * Logged in users will see pawsts from who they pawllow.
