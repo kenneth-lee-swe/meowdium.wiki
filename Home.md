@@ -9,5 +9,5 @@ Meowdium, a [medium](https://www.medium.com) clone, is a blog where cats can sha
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories](https://github.com/kennethmanhonglee/meowdium/wiki/User-Stories)
-
+A few user stories that define our feature set.
 
