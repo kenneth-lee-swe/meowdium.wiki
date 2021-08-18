@@ -22,6 +22,12 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 * As a registered user and logged in user, when I return the page, I would like to still be logged in.
 
+## Log out
+* As a registered and authorized user, I would like to be able to log out.
+  * When I click the logout button: 
+    * I expect to be redirected to the home page.
+    * I expect to no longer be able to like/edit my posts/comments.
+
 ## Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
