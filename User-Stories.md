@@ -28,3 +28,28 @@
   * When I'm on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+# Pawsts
+* As an unregistered and unauthorized user, I would like to be able to view posts.
+  * When I am on the generic feed: 
+    * I can click on a post
+      * So that I can read the posts and its associated comments
+* As a registered and authorized user, I would like to be able to view posts.
+  * When I am on my feed:
+    * I can see posts from other users
+      * So that I can like on their post
+    * I can click on other user's posts
+      * So that I can read the posts and its associated comments
+      * So that I can post a comment on other users' posts
+      * So that I can edit/delete a comment on other users' posts
+    * I can see posts from myself
+      * So that I can like/edit/delete my own posts
+    * I can click on posts from myself
+      * So that I can comment on my own posts
+      * So that I can edit/delete my comments on my own posts
+
+# Likes
+* As an unregistered and unauthorized user, I would like to be able to view the amount of likes on posts.
+* As a registered and authorized user, I would like to be able to:
+  * view the amount of likes on posts.
+  * like/unlike posts
