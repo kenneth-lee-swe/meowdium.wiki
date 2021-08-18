@@ -14,7 +14,6 @@
 ## 3. Pawments (Comments)
 * Logged in users can post pawments.
 * Logged in users can edit and delete their own pawments.
-* Logged in users can reply to other users' pawments.
 * All users can view pawments on pawsts.
 
 ## 4. Catnips (Likes)
@@ -31,6 +30,7 @@
   * Logged in users can unpawllow other users.
   * All users can view other users' pawllowers.
 * Logged in users can like comments.
+* Logged in users can reply to other users' pawments.
 * Read time for each post.
 * Topics/categories
 * Bookmarks
