@@ -24,10 +24,6 @@
 * Logged in users can remove their own catnips.
 * All users can see how many users have catnipped a post.
 
-## 6. Pawllows (Follows)
-* Logged in users can pawllow other users.
-* Logged in users can unpawllow other users.
-* All users can view other users' pawllowers.
 
 ## 7. Feed
 * Logged in users will see pawsts from who they pawllow.
@@ -44,6 +40,10 @@
 * Code snippets to highlight the best code
 
 ## Bonus
+* Pawllows (Follows)
+>> * Logged in users can pawllow other users.
+>> * Logged in users can unpawllow other users.
+>> * All users can view other users' pawllowers.
 * Logged in users can like comments.
 * Read time for each post.
 * Topics/categories
