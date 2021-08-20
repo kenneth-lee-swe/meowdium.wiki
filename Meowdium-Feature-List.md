@@ -22,9 +22,6 @@
 * All users can see how many users have catnipped a post.
 
 ## Bonus
-* Feed
-  * Logged in users will see pawsts from who they pawllow.
-  * Posts on feed include author, title, text snippet, thumbnail, and timestamp.
 * Pawllows (Follows)
   * Logged in users can pawllow other users.
   * Logged in users can unpawllow other users.
