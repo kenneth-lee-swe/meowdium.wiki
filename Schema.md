@@ -1,1 +1,1 @@
-![image of meowdium schema](https://github.com/kristopher-castillo/saved-images/blob/main/Meowdium.png)
+![](https://github.com/kristopher-castillo/saved-images/blob/main/Meowdium%20revised1.png)
