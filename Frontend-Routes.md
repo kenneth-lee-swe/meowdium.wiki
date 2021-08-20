@@ -33,7 +33,6 @@ To a logged in user, this page will show a form that accepts:
   * title
   * subtitle - optional
   * content
-  * picture - optional
 
 This page will have these routes:
   * `GET /pawsts/new`
