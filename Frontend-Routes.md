@@ -4,15 +4,15 @@
 ### Log in page
 A logged in user will get redirected to the home page. 
 This page displays a log in form.
-* `GET /login`
-* `POST /login`
+* `GET /users/login`
+* `POST /users/login`
 
 ## `/signup`
 ### Sign up page
 A logged in user will get redirected to the home page. 
 This page displays a signup form.
-* `GET /signup`
-* `POST /signup`
+* `GET /users/signup`
+* `POST /users/signup`
 
 ## `/` (Home page)
 This page displays the feed where it shows five most recent Pawsts, their authors, subtitles, image, date posted. 
