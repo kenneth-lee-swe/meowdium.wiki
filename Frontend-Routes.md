@@ -6,6 +6,7 @@ A logged in user will get redirected to the home page.
 This page displays a log in form.
 * `GET /users/login`
 * `POST /users/login`
+* 'POST /users/logout'
 
 ## `/signup`
 ### Sign up page
