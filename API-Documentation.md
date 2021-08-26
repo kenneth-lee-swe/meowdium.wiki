@@ -3,5 +3,4 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Catnips
 * A logged in user can catnip(like) with visible confirmation causing a refresh/redirect. 
-  * `POST /api/pawsts/:id/catnips` - like a pawst
-  * `DELETE /api/catnips/:id` - like a pawst
+  * `POST /api/pawsts/:id/catnips` - like a pawst or unlike pawst
