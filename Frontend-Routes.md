@@ -6,7 +6,7 @@ A logged in user will get redirected to the home page.
 This page displays a log in form.
 * `GET /users/login`
 * `POST /users/login`
-* 'POST /users/logout'
+* `POST /users/logout`
 
 ## `/signup`
 ### Sign up page
@@ -47,9 +47,3 @@ A logged in user will be able to catnip or pawment by clicking on the catnip ico
 The logged in owner of the pawst can edit or delete the pawst content. 
   * `GET /pawsts/:id` - displays pawst
   * `POST /pawsts/:id` - edit pawst
-  * `POST /pawsts/:pawstId/catnips` - like a pawst
-  * `POST /catnips/:catnipId/delete` - unlike a pawst
-  * `POST /pawsts/:pawstId/pawments` - add a pawment
-  * `POST /pawments/:id/edit` - edit a pawment
-  * `POST /pawments/:id/delete` - delete a pawment
-
