@@ -47,3 +47,4 @@ A logged in user will be able to catnip or pawment by clicking on the catnip ico
 The logged in owner of the pawst can edit or delete the pawst content. 
   * `GET /pawsts/:id` - displays pawst
   * `POST /pawsts/:id` - edit pawst
+  * `POST /pawsts/:pawstId/pawments` - add a pawment (dynamic)
