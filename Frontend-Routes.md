@@ -24,7 +24,8 @@ It will also have a sidebar that shows random posts that are not already shown i
 ## `/users/:id` (user page)
 This page will show a user's posts. 
 A logged in user will be able to edit/delete their own pawsts if they are on their own user page. 
-A logged in user or unauthorized user will be able to view on pawsts if they are on someone else's user page. 
+A logged in user will be able to view all pawsts if they are on someone else's user page. 
+An unauthorized user will be redirected to the login page. 
 
   * `GET /users/:id` 
 
